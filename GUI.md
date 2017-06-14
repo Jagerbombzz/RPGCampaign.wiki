@@ -17,13 +17,17 @@ As an important area of any game, we needed to have UI that looked attractive an
 <p>image link</p>
 <p>image link</p>
 
+--- 
 
 ## **Inspiration**
+
+---
 
 We took inspiration from games that have come before us to ...
 -
 -
 -
+
 ---
 
 ## **Reflection**
