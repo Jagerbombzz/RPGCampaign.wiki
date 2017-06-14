@@ -6,7 +6,7 @@
 
 ---
 
-As an important area of any game, we needed to have UI that looked attractive and complemented the code that had been written....
+As an important area of any game, we needed to have UI that looked attractive and complemented the code that had been written...
 
 ## **Research:**
 -
@@ -20,8 +20,6 @@ As an important area of any game, we needed to have UI that looked attractive an
 --- 
 
 ## **Inspiration**
-
----
 
 <p> We took inspiration from games that have come before us to... </p>
 -
