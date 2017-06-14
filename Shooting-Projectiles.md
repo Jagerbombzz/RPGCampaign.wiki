@@ -13,7 +13,7 @@ I really enjoyed getting the projectile code working, with the help of Stephen C
 
 --- 
 
-### Spells
+## Spells
 
 Given more time and had our group project size been a bit bigger, I would have liked to have made more spells and particle effects, as we had both planned out a range of potential spells and abilities that we wanted to implement in the game.
 
