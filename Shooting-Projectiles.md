@@ -22,10 +22,5 @@ I really enjoyed getting the projectile code working, with the help of Stephen C
 
 Given more time and had our group project size been a bit bigger, I would have liked to have made more spells and particle effects, as we had both planned out a range of potential spells and abilities that we wanted to implement in the game.
 
-[Image](https://drive.google.com/open?id=0B0dw4_MjhuV2aF8xSmNHdWxWbDg)[GUI](https://drive.google.com/open?id=0B0dw4_MjhuV2aVJTSkpQNmZ5dDQ)
-
-
-
-<p align="center">
-  <img src="https://lh3.googleusercontent.com/fdZb9cFK0_UH_ds6IIl30CLFrnHPMaPkVYdyZNULe1Q1Dntzh_7EbhDhi3Nkm11NwznLBntS05AhBl4=w1919-h973-rw" width="75%">
+[gui](https://drive.google.com/file/d/0B0dw4_MjhuV2aVJTSkpQNmZ5dDQ/view)ntS05AhBl4=w1919-h973-rw" width="75%">
 </p>
