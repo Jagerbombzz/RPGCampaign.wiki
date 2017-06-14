@@ -23,7 +23,7 @@ As an important area of any game, we needed to have UI that looked attractive an
 
 ---
 
-We took inspiration from games that have come before us to ...
+<p> We took inspiration from games that have come before us to </p> ...
 -
 -
 -
@@ -32,5 +32,5 @@ We took inspiration from games that have come before us to ...
 
 ## **Reflection**
 
-I really enjoy working with design as I have had previous experience in the past with that and lacking a designer I stood up to the role of designing the 'look' of our game...
+<p>I really enjoy working with design as I have had previous experience in the past with that and lacking a designer I stood up to the role of designing the 'look' of our game...</p>
 
