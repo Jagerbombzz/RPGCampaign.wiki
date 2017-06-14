@@ -4,13 +4,13 @@ Originally my code was used to get one projectile from an object to collide and 
 
       public class FireBallParticle : MonoBehaviour
 {
-          public ParticleSystem Ball;
-          public ParticleSystem Tail;
-          public ParticleSystem Explosion;
-          public AudioSource Shot;
-          public AudioSource ExplosionAudio;
-
-          public float DestinationProximity = 0.1f;
+               public ParticleSystem Ball;
+               public ParticleSystem Tail;
+               public ParticleSystem Explosion;
+               public AudioSource Shot;
+               public AudioSource ExplosionAudio;
+ 
+               public float DestinationProximity = 0.1f;
 
           public void MoveToDetonate(Transform target, float speed, Action moveComplete = null, Action explosionComplete = null)
     {
@@ -26,5 +26,5 @@ Originally my code was used to get one projectile from an object to collide and 
     {
               DoDetonate(destroy, explosionComplete);
     }
-}             
-         
+}
+}                     
