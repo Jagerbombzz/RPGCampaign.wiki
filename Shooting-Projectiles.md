@@ -5,24 +5,24 @@ Originally my code was used to get one projectile from an object to collide and 
 
     IEnumerator DoDetonate(bool destroy, Action explosionComplete)
 {
-        // Play particle systems and sound
-        Explosion.Play();
-        ExplosionAudio.Play();
+            // Play particle systems and sound
+            Explosion.Play();
+            ExplosionAudio.Play();
 
-        // Wait for explosion particle to finish
-        yield return new WaitWhile(() => Explosion.isPlaying);
+            // Wait for explosion particle to finish
+            yield return new WaitWhile(() => Explosion.isPlaying);
 
-        // Stop particle systems
-        Explosion.Stop();
-        ExplosionAudio.Stop();
+            // Stop particle systems
+            Explosion.Stop();
+            ExplosionAudio.Stop();
 
-        // Call the explosionComplete delegate if it was supplied
-        if (explosionComplete != null)
-            explosionComplete();
+            // Call the explosionComplete delegate if it was supplied
+            if (explosionComplete != null)
+                explosionComplete();
 
-        // Destroy the object is asked to
-        if (destroy)
-            Destroy(gameObject);
+            // Destroy the object is asked to
+            if (destroy)
+                Destroy(gameObject);
 }
 
 
