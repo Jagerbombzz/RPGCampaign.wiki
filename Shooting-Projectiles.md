@@ -1,10 +1,5 @@
 # **Shooting projectiles**
-
 ---
-
-<p align="center">
-  <img src="https://lh6.googleusercontent.com/9-iKOlZ7v_f9s1BlctVEalPVdG1eGVpZBkkDXfwQZzJzXRUXMyniMa3rZo-csOd_0yFJAhQuszKX0L8=w1919-h973-rw" width="75%">
-</p>
 
 Originally my code was used to get one projectile from an object to collide and hit another object, so as to simulate a 'player character' attacking an 'enemy character'. The code however needed to be adjusted to be able to handle images and particle effects, as well as being able to account for player movement and enemy movement on the hex grid map. To that end, we adjusted my code to better suit our needs.
 
@@ -22,5 +17,3 @@ I really enjoyed getting the projectile code working, with the help of Stephen C
 
 Given more time and had our group project size been a bit bigger, I would have liked to have made more spells and particle effects, as we had both planned out a range of potential spells and abilities that we wanted to implement in the game.
 
-[gui](https://drive.google.com/file/d/0B0dw4_MjhuV2aVJTSkpQNmZ5dDQ/view)ntS05AhBl4=w1919-h973-rw" width="75%">
-</p>
