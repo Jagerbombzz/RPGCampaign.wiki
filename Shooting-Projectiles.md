@@ -25,5 +25,5 @@ Given more time and had our group project size been a bit bigger, I would have l
 [Image](https://drive.google.com/open?id=0B0dw4_MjhuV2aF8xSmNHdWxWbDg)
 
 <p align="center">
-  <img src="https://drive.google.com/open?id=0B0dw4_MjhuV2aF8xSmNHdWxWbDg" width="75%">
+  <img src="https://lh3.googleusercontent.com/fdZb9cFK0_UH_ds6IIl30CLFrnHPMaPkVYdyZNULe1Q1Dntzh_7EbhDhi3Nkm11NwznLBntS05AhBl4=w1919-h973-rw" width="75%">
 </p>
