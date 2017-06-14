@@ -13,13 +13,16 @@ As an important area of any game, we needed to have UI that looked attractive an
 -
 -
 
-image link
-image link
-image link
+<p>image lin</p>
+<p>image lin</p>
+<p>image lin</p>
 ---
 
 ## **Inspiration**
 We took inspiration from games that have come before us to ...
+-
+-
+-
 ---
 
 ## **Reflection**
