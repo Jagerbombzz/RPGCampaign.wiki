@@ -9,7 +9,7 @@ Originally my code was used to get one projectile from an object to collide and 
 
 ## Spells
 
-Given more time and had our group project size been a bit bigger, I would have liked to have made more spells and particle effects, as we had both planned out a range of potential spells and abilities that we wanted to implement in the game, But due to time constraints and our team size we were unable to implement all features that we wanted to.
+Given more time and had our group project size been a bit bigger, I would have liked to have made more spells and particle effects, as we had both planned out a range of potential [spells](https://drive.google.com/open?id=0B0dw4_MjhuV2aF8xSmNHdWxWbDg) and abilities that we wanted to implement in the game, But due to time constraints and our team size we were unable to implement all features that we wanted to.
 
 ## Reflection
 
