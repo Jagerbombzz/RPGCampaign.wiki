@@ -25,6 +25,5 @@ Originally my code was used to get one projectile from an object to collide and 
           public void Detonate(bool destroy, Action explosionComplete)
     {
               DoDetonate(destroy, explosionComplete);
-    }
 }
-}                     
+                     
