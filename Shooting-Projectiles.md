@@ -14,4 +14,10 @@ Originally my code was used to get one projectile from an object to collide and 
 
 ## Reflection
 
-I really enjoyed implementing pathfinding into our game because its a challenging programming task, but there is also no end to explanatory information regarding Dijkstra's algorithm. I added the challenge of making the system modular so that it could be used regardless of which graph type system it is navigating upon. I also chose to use a Fibonacci Heap in conjunction with the algorithm for added efficiency. Overall, I'm very proud of the code I wrote for the pathfinding system.
+I really enjoyed getting the projectile code working, with the help of Stephen Clark. Stephen had more experience with working in Unity than I and he guided me through working with a Game Engine for the first time. Had I had more time before selecting my project I would have tried out more [Unity Tutorials](https://unity3d.com/learn/tutorials) and done a bit more research on how Unity works, so as to get a better understanding and overall improve my input to the group as a whole. I'm very proud of the code I wrote for the Character and enemy projectiles with Stephens guidance. 
+
+--- 
+
+### Spells
+
+Given more time and had our group project size been a bit bigger, I would have liked to have made more spells and particle effects, as we had both planned out a range of potential spells and abilities that we wanted to implement in the game.
