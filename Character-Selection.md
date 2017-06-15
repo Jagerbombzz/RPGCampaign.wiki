@@ -21,7 +21,7 @@ For research into character models, I took inspiration from the Following:
 <img src="https://s-media-cache-ak0.pinimg.com/originals/73/14/e5/7314e5db541dc9b30aac033eac4abaa5.jpg" width="50%">
 </p>
 
-<p style="float:right;width:50%;height:150px;">
+<p style="align:left;width:50%;height:150px;">
 <img src="https://image.shutterstock.com/z/stock-vector-cartoon-characters-depicting-the-four-elements-vector-illustration-with-simple-gradients-all-57105667.jpg" width="50%">
 </p>
 
