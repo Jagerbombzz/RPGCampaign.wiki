@@ -3,6 +3,12 @@
 
 Originally my code was used to get one projectile from an object to collide and hit another object, so as to simulate a 'player character' attacking an 'enemy character'. The code however needed to be adjusted to be able to handle images and particle effects, as well as being able to account for player movement and enemy movement on the hex grid map. To that end, we adjusted my code to better suit our needs.
 
+<p float="left">
+  <img src="https://lh4.googleusercontent.com/iN4Vadt_7brb79MYbLAuCGDwYGiwp4utdLDhV7Raur3i9zfmZKsi0molsNCrCKc-JYAVmIoDBAENHQo=w1919-h973-rw" width="75%">
+</p>
+
+https://drive.google.com/open?id=0B0dw4_MjhuV2MmpTVUI5dHE3cmM
+
 [Shooting Code Link:](https://github.com/Jagerbombzz/RPGCampaign/tree/master/Assets/Project/Scripts/Particles)
 
 ---
