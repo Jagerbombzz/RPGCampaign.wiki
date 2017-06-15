@@ -23,8 +23,8 @@ Enemy UI:
 </p>
 
 <p align="middle">
-<b>Diablo 3</b>
-<img src="https://www.windowscentral.com/sites/wpcentral.com/files/styles/larger_wm_blw/public/field/image/2016/05/Overwatch-Review%20%289%29.jpg?itok=8yF7aTwF" width="80%">
+<b>Overwatch</b>
+<img src="https://www.windowscentral.com/sites/wpcentral.com/files/styles/larger_wm_blw/public/field/image/2016/05/Overwatch-Review%20%289%29.jpg?itok=8yF7aTwF" width="100%">
 </p>
 
 
