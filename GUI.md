@@ -21,6 +21,7 @@ Enemy UI:
 <b>Diablo 3</b>
 <img src="https://us.battle.net/d3/static/images/game/guide/fundamentals/action-bar.jpg?v=58-100" width="100%">
 </p>
+<p>With Diablo 3 I liked how the UI was laid out as it wasn't overbearing, or taking away from the game. Having it centred down the bottom of the screen meant that we had a better view of what was happening in the game itself. I also liked the idea of having a health bar and energy bar been displayed, however, to minimise the intrusiveness to the bottom of the screen we opted to have the health and energy bars display over the character and enemies themselves. We kept the idea of having buttons to be clicked to use spells though.</p>
 
 <p align="middle">
 <b>Overwatch</b>
@@ -30,6 +31,9 @@ Enemy UI:
 <p align="middle">
 <b>Final Fantasy X</b>
 <img src="http://www.hardcoregamer.com/wp-content/uploads/2014/03/ffx_battle7.jpg" width="100%">
+</p>
+<p>
+From Final Fantasy VII and X we took jrpgs formula of having turned based combat. We loved the ability of showing a UI for the player to see whos turn was up next on a side pannel.
 </p>
 
 <p align="middle">
