@@ -27,22 +27,27 @@ Enemy UI:
 <b>Overwatch</b>
 <img src="https://www.windowscentral.com/sites/wpcentral.com/files/styles/larger_wm_blw/public/field/image/2016/05/Overwatch-Review%20%289%29.jpg?itok=8yF7aTwF" width="100%">
 </p>
+<p>Overwatch was inspirational in terms of showing us how the newest current games have their UI laid out. The character selection screen for Overwatch has a similar feel to it that of 'League of Legends' where you lock in your hero of choice and it's displayed to all other gamers, locking out that choice for others. The particle effects used really make it all pop. It would have been nice to use something similar with our UI but we didn't quite get to that stage in our development. But this could be looked at again going forward with the project.
+ 
+</p>
 
 <p align="middle">
 <b>Final Fantasy X</b>
 <img src="http://www.hardcoregamer.com/wp-content/uploads/2014/03/ffx_battle7.jpg" width="100%">
 </p>
 <p>
-From Final Fantasy VII and X we took jrpgs formula of having turned based combat. We loved the ability of showing a UI for the player to see whos turn was up next on a side pannel.
+From Final Fantasy VII, and Final Fantasy X I took note of JRPG's formula of having turned based combat. We loved the ability to show a UI for the player to see who's turn was up next on a side panel. We managed to implement a feature like this that's scrolls through and lets the player know who's turn is next.
 </p>
 
 <p align="middle">
 <b>Avatar Legend of Korra</b>
 <img src="http://artgames.info/img/The-Legend-Of-Korra-Screenshot-1.jpg" width="100%">
 </p>
+<p>Our game in general derives a lot of its similarities from 'Avatar The Last Airbender' The idea of the four elements was a key focus of our game, however we tried to change it up a bit by having land zones based on the four elements and having them all vying for dominance across all the Hex Maps. We wanted each element to have a unique feel about it, so as to appeal to a wider variety of players.
+</p>
 
 ---
 
 ## **Reflection**
-<p>I really enjoy working with design as I have had previous experience in the past with that and lacking a designer I stood up to the role of designing the 'look' of our game...</p>
+<p>I really enjoy working with the design of the game, as I have had previous experience in the past with that and lacking a designer I stood up to the role of designing the 'look' of our game. I got to dabble with the coding in terms of getting objects to shot and collide with each other. I would like to have had more of an opportunity to do some more coding. </p>
 
