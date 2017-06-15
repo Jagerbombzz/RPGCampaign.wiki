@@ -18,7 +18,7 @@ Enemy UI:
 ## **Research:**
 
 <p align="middle">
-Diablo 3
+**Diablo 3**
 <img src="https://us.battle.net/d3/static/images/game/guide/fundamentals/action-bar.jpg?v=58-100" width="100%">
 </p>
 - Avatar the Last Airbender
