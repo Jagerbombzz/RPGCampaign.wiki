@@ -21,10 +21,13 @@ Enemy UI:
 <b>Diablo 3</b>
 <img src="https://us.battle.net/d3/static/images/game/guide/fundamentals/action-bar.jpg?v=58-100" width="100%">
 </p>
-- Avatar the Last Airbender
-[Image]
-- Overwatch
-[Image]
+
+<p align="middle">
+<b>Diablo 3</b>
+<img src="https://www.windowscentral.com/sites/wpcentral.com/files/styles/larger_wm_blw/public/field/image/2016/05/Overwatch-Review%20%289%29.jpg?itok=8yF7aTwF" width="80%">
+</p>
+
+
 -FFX
 [image]
 
