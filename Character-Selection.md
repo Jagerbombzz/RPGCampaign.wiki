@@ -9,7 +9,7 @@ The Character selection screen was the third task of my four tasks, but only mad
 The image above shows the direction I was intending to head with the character selection.
 
 The idea was to have four of the character types that were essentially the leaders of the factions that would each have their own benefits for choosing them, they would have advantages and disadvantages to the other element types. 
-[image of %] 
+
 
 ## **Research**
 
