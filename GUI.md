@@ -6,31 +6,27 @@
 
 ---
 
-As an important area of any game, we needed to have UI that looked attractive and complemented the code that had been written...
+As an important area of any game, we needed to have UI that looked attractive and complemented the code that had been written. I felt that these games below all had unique GUI that suited their games look and feel and could be applied in some way to our own game. After a bit of discussion with my teammate and input from others I decided to base our game around Diablo's UI, but with a more cartoonish feel like 'Overwatch' as that seemed to best suit our games vibe.
+
+Actionbar:
+
+Character UI:
+
+Enemy UI:
+
 
 ## **Research:**
--
--
--
-
-<p>image link</p>
-<p>image link</p>
-<p>image link</p>
-
---- 
-
-## **Inspiration**
-
--
--
--
-
-<p> We took inspiration from games that have come before us to... </p>
-
+- Diablo 3
+[Image]
+- Avatar the Last Airbender
+[Image]
+- Overwatch
+[Image]
+-FFX
+[image]
 
 ---
 
 ## **Reflection**
-
 <p>I really enjoy working with design as I have had previous experience in the past with that and lacking a designer I stood up to the role of designing the 'look' of our game...</p>
 
