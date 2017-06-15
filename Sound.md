@@ -8,7 +8,7 @@ it was talked about that we would have sound playing in the background that woul
 ---
 
 <p float="left">
-  <img src="https://lh5.googleusercontent.com/k5t81bg1tf761uooz-PvIDV9SvZuCLCxNno9CKV3srmlemKzVqUfzFjybBMoCXI5SY8GAOyfQM5V2wM=w1919-h973-rw" width="50%">
+  <img src="https://lh5.googleusercontent.com/k5t81bg1tf761uooz-PvIDV9SvZuCLCxNno9CKV3srmlemKzVqUfzFjybBMoCXI5SY8GAOyfQM5V2wM=w1919-h973-rw" width="60%">
 </p>
 
 [Sound Files](https://github.com/Clarksj4/RPGCampaign/tree/master/Assets/Project/Sounds)
