@@ -1,1 +1,1 @@
-&copy Nick Mowat
+© Nick Mowat & Stephen Clark 2017
