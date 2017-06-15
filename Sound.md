@@ -5,9 +5,8 @@ We needed to end our game with sound files
 midway through we decided my last task would be to implement sound files into the game
 it was talked about that we would have sound playing in the background the would loop. We also discussed having the sound change based on the situation and also sound effects for when the spell is cast and then again a sound for impact which some were implemented into the game. We managed to get a sound Track looping throughout the game and also it would pick a track at random from one of 7 tracks so as not to get too repetitive for the player.
 
-- sound file code link
+[Sound Files](https://github.com/Clarksj4/RPGCampaign/tree/master/Music)
 
-- link sound file
 - link sound file
 - link sound file
 
