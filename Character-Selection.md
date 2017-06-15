@@ -21,7 +21,7 @@ For research into character models, I took inspiration from the Following:
 by Knickolaus
 
 
-<p float="left" align="center">
+<p style="float:left;width:100px;height:150px;">
 <img src="https://s-media-cache-ak0.pinimg.com/originals/73/14/e5/7314e5db541dc9b30aac033eac4abaa5.jpg" width="50%">
 </p>
 
