@@ -19,7 +19,7 @@ As an important area of any game, we needed to have UI that looked attractive an
 
 ### **Character UI:**
 <p float="left">
-  <img src="https://lh3.googleusercontent.com/Duk4vrulWupUC8l9M_4XbMSyCe1lik56PizDP9d1uj8_s8NclPV0fGrXTNPV6BgitgKoVi3Be-Vz_gc=w1919-h973-rw" width="100%">
+  <img src="https://lh3.googleusercontent.com/Duk4vrulWupUC8l9M_4XbMSyCe1lik56PizDP9d1uj8_s8NclPV0fGrXTNPV6BgitgKoVi3Be-Vz_gc=w1919-h973-rw" width="75%">
 </p>
 
 https://drive.google.com/open?id=0B0dw4_MjhuV2dmVhRTFsZ2h0RlE
@@ -28,7 +28,7 @@ https://drive.google.com/open?id=0B0dw4_MjhuV2dmVhRTFsZ2h0RlE
 
 ### **Enemy UI:**
 <p float="left">
-  <img src="https://lh6.googleusercontent.com/zY6TkjMn315YcSTJsT1U6FwvxgvdCMBi1JvyYe9mjoDAvIWTd5RJw5ceofgnL9NMH15lmc4G77W7kjQ=w1919-h973" width="100%">
+  <img src="https://lh6.googleusercontent.com/zY6TkjMn315YcSTJsT1U6FwvxgvdCMBi1JvyYe9mjoDAvIWTd5RJw5ceofgnL9NMH15lmc4G77W7kjQ=w1919-h973" width="75%">
 </p>
 
 https://drive.google.com/open?id=0B0dw4_MjhuV2NTlxRGhQNjhGRDA
