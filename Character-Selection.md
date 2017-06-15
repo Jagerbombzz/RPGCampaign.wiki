@@ -17,11 +17,11 @@ The idea was to have four of the character types that were essentially the leade
 
 For research into character models, I took inspiration from the Following:
 
-<p style="float:left;width:100px;height:150px;">
+<p style="float:left;width:50%;height:150px;">
 <img src="https://s-media-cache-ak0.pinimg.com/originals/73/14/e5/7314e5db541dc9b30aac033eac4abaa5.jpg" width="50%">
 </p>
 
-<p style="float:right;width:100px;height:150px;">
+<p style="float:right;width:50%;height:150px;">
 <img src="https://image.shutterstock.com/z/stock-vector-cartoon-characters-depicting-the-four-elements-vector-illustration-with-simple-gradients-all-57105667.jpg" width="50%">
 </p>
 
