@@ -27,9 +27,10 @@ Enemy UI:
 <img src="https://www.windowscentral.com/sites/wpcentral.com/files/styles/larger_wm_blw/public/field/image/2016/05/Overwatch-Review%20%289%29.jpg?itok=8yF7aTwF" width="100%">
 </p>
 
-
--FFX
-[image]
+<p align="middle">
+<b>Final Fantasy X</b>
+<img src="http://www.hardcoregamer.com/wp-content/uploads/2014/03/ffx_battle7.jpg" width="100%">
+</p>
 
 ---
 
