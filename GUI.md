@@ -17,10 +17,23 @@ As an important area of any game, we needed to have UI that looked attractive an
 
 ---
 
-Character UI:
+### **Character UI:**
+<p float="left">
+  <img src="https://lh4.googleusercontent.com/X1J0i6dofNIAZQ9P2QnGuhhGx-qqc8ZJMrmhyCKRHlLmdN8ahpK07cl726AYRIAqEm9Aoug1nAA0jsA=w1919-h973-rw" width="100%">
+</p>
 
-Enemy UI:
+https://drive.google.com/open?id=0B0dw4_MjhuV2dmVhRTFsZ2h0RlE
 
+---
+
+### **Enemy UI:**
+<p float="left">
+  <img src="https://lh4.googleusercontent.com/X1J0i6dofNIAZQ9P2QnGuhhGx-qqc8ZJMrmhyCKRHlLmdN8ahpK07cl726AYRIAqEm9Aoug1nAA0jsA=w1919-h973-rw" width="100%">
+</p>
+
+https://drive.google.com/open?id=0B0dw4_MjhuV2NTlxRGhQNjhGRDA
+
+---
 
 ## **Research:**
 
