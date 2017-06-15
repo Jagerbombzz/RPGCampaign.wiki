@@ -23,13 +23,17 @@ Enemy UI:
 </p>
 <p>With Diablo 3 I liked how the UI was laid out as it wasn't overbearing, or taking away from the game. Having it centred down the bottom of the screen meant that we had a better view of what was happening in the game itself. I also liked the idea of having a health bar and energy bar been displayed, however, to minimise the intrusiveness to the bottom of the screen we opted to have the health and energy bars display over the character and enemies themselves. We kept the idea of having buttons to be clicked to use spells though.</p>
 
+---
+
 <p align="middle">
 <b>Overwatch</b>
 <img src="https://www.windowscentral.com/sites/wpcentral.com/files/styles/larger_wm_blw/public/field/image/2016/05/Overwatch-Review%20%289%29.jpg?itok=8yF7aTwF" width="100%">
 </p>
+
 <p>Overwatch was inspirational in terms of showing us how the newest current games have their UI laid out. The character selection screen for Overwatch has a similar feel to it that of 'League of Legends' where you lock in your hero of choice and it's displayed to all other gamers, locking out that choice for others. The particle effects used really make it all pop. It would have been nice to use something similar with our UI but we didn't quite get to that stage in our development. But this could be looked at again going forward with the project.
- 
 </p>
+
+---
 
 <p align="middle">
 <b>Final Fantasy X</b>
@@ -38,6 +42,8 @@ Enemy UI:
 <p>
 From Final Fantasy VII, and Final Fantasy X I took note of JRPG's formula of having turned based combat. We loved the ability to show a UI for the player to see who's turn was up next on a side panel. We managed to implement a feature like this that's scrolls through and lets the player know who's turn is next.
 </p>
+
+---
 
 <p align="middle">
 <b>Avatar Legend of Korra</b>
