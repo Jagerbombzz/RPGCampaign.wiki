@@ -23,8 +23,8 @@ For research into character models, I took inspiration from the Following:
 
 <p style="align:left;width:50%;height:150px;">
 <img src="https://image.shutterstock.com/z/stock-vector-cartoon-characters-depicting-the-four-elements-vector-illustration-with-simple-gradients-all-57105667.jpg" width="50%">
-I liked the designs for these dragons early on, if I'd had more time I would have designed similar dragons that would be the main playable characters however I would have needed a designer to set it up with wireframes first so that it could be used as an asset.
 </p>
+I liked the designs for these dragons early on, if I'd had more time I would have designed similar dragons that would be the main playable characters however I would have needed a designer to set it up with wireframes first so that it could be used as an asset.
 
 
 ## **Reflection**
