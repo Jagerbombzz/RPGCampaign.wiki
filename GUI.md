@@ -32,6 +32,11 @@ Enemy UI:
 <img src="http://www.hardcoregamer.com/wp-content/uploads/2014/03/ffx_battle7.jpg" width="100%">
 </p>
 
+<p align="middle">
+<b>Avatar Legend of Korra</b>
+<img src="http://artgames.info/img/The-Legend-Of-Korra-Screenshot-1.jpg" width="100%">
+</p>
+
 ---
 
 ## **Reflection**
