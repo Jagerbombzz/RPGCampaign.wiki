@@ -24,7 +24,7 @@ by Knickolaus
 by Dragonsandbeasties
 
 <p align="left">
-<img src="https://image.shutterstock.com/z/stock-vector-cartoon-characters-depicting-the-four-elements-vector-illustration-with-simple-gradients-all-57105667.jpg" width="35%">
+<img src="https://image.shutterstock.com/z/stock-vector-cartoon-characters-depicting-the-four-elements-vector-illustration-with-simple-gradients-all-57105667.jpg" width="50%">
 </p>
 
 ## **Reflection**
