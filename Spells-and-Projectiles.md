@@ -16,7 +16,7 @@ Originally my code was used to get one projectile from an object to collide and 
 ## Spells
 
 <p float="left">
-  <img src="https://lh4.googleusercontent.com/Z9tgpGusd_8IqZzuq2ROai2cvsTsaaXxNe2em8AQVn26SeJR5POuydSWneskb1pKcMjXr4MQQQ0M4gE=w1919-h973-rw" width="75%">
+  <img src="https://lh4.googleusercontent.com/Z9tgpGusd_8IqZzuq2ROai2cvsTsaaXxNe2em8AQVn26SeJR5POuydSWneskb1pKcMjXr4MQQQ0M4gE=w1919-h973-rw" width="100%">
 </p>
 
 
