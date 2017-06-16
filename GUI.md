@@ -1,7 +1,7 @@
 # **Graphical User Interface  (GUI)**
 
 <p float="left">
-  <img src="https://drive.google.com/file/d/0B0dw4_MjhuV2aVJTSkpQNmZ5dDQ" width="75%">
+  <img src="https://lh4.googleusercontent.com/pve5Lapu0Qtp7PvjpVjaqTHqJZjYBepKmC_f3uTw1mQgCbeDPedso2QL8gCJTAvcAeZ8pmniqPyEQNQ=w1919-h973-rw" width="75%">
 </p>
 
 ---
