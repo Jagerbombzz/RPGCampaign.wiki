@@ -6,9 +6,9 @@
 
 The Character selection screen was the third task of my four tasks, it made it to the early stages of development as we didn't quite get all the elemental types and spells implemented, so decided it wouldn't have made sense to include a character selection screen without first having the spells for the character type and the final character models themselves. 
 
-The image above shows the direction I was intending to head with the character selection.
+The idea was to have four of the character types that were essentially the leaders of the factions that would each have their own benefits for choosing them, they would have advantages and disadvantages to the other element types. For instance, Fire would be stronger against Earth, Water Would be stronger against Fire.
 
-The idea was to have four of the character types that were essentially the leaders of the factions that would each have their own benefits for choosing them, they would have advantages and disadvantages to the other element types. 
+We Tossed up between a few models offered on Mixamo during the early stages of development but couldn't settle on models that matched up perfectly with our games end goal. There was potential from the Unity website itself but would have had to invest some money into it.
 
 
 ## **Research**
