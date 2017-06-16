@@ -12,7 +12,7 @@ As an important area of any game, we needed to have UI that looked attractive an
 
 ### **Actionbar:**
 <p float="left">
-  <img src="https://lh4.googleusercontent.com/X1J0i6dofNIAZQ9P2QnGuhhGx-qqc8ZJMrmhyCKRHlLmdN8ahpK07cl726AYRIAqEm9Aoug1nAA0jsA=w1919-h973-rw" width="100%">
+  <img src="https://lh5.googleusercontent.com/-5PVEIz6uu0FTlxdO6Fvb4PMcyTRDAFCPxQN33kl4QNkSaNqJBUA0DN9pumR5C_T6oTv5WcZs515uiI=w1919-h973-rw" width="100%">
 </p>
 
 <p>
