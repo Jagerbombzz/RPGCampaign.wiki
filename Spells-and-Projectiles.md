@@ -15,6 +15,11 @@ Originally my code was used to get one projectile from an object to collide and 
 
 ## Spells
 
+<p float="left">
+  <img src="https://lh4.googleusercontent.com/Z9tgpGusd_8IqZzuq2ROai2cvsTsaaXxNe2em8AQVn26SeJR5POuydSWneskb1pKcMjXr4MQQQ0M4gE=w1919-h973-rw" width="75%">
+</p>
+
+
 Given more time and had our group project size been a bit bigger, I would have liked to have made more spells and particle effects, as we had both planned out a range of potential [spells](https://drive.google.com/open?id=0B0dw4_MjhuV2aF8xSmNHdWxWbDg) and abilities that we wanted to implement in the game, But due to time constraints and our team size we were unable to implement all features that we wanted to.
 
 ---
