@@ -16,7 +16,7 @@ As an important area of any game, we needed to have UI that looked attractive an
 </p>
 
 <p>
-The Spell wheel was designed to work as a selector tool that the player would choose the combination of spells they wanted to use in each one of four slots of the action bar that would be unlocked by levelling up and defeating 'bad guys' For instance following our [Spells](https://drive.google.com/open?id=0B0dw4_MjhuV2aF8xSmNHdWxWbDg) chart if <b>Slot 1</b>= Fire <b>Slot 2</b> = Water the spell would be the 'Mist' spell that would fog up a single cell. 
+The Spell wheel was designed to work as a selector tool that the player would choose the combination of spells they wanted to use in each one of four slots of the action bar that would be unlocked by levelling up and defeating 'bad guys' For instance following our Spells chart if <b>Slot 1</b>= Fire <b>Slot 2</b> = Water the spell would be the 'Mist' spell that would fog up a single cell. 
 
 With our 'End Turn' button we went through a few different iterations due to user feedback, because of this feedback we changed the look of the button and the location of the button opting for it to sit alongside the Turn system. During our showcase, we received some more useful feedback learning that while others understood what to click and where to click it, there were also some who didn't and became confused. They did not understand that the Turn System icons was not the end turn field, but were the button itself sitting next to this.
 </p>
