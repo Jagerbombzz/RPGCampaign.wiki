@@ -4,7 +4,7 @@
 
 ## **In Brief**
 
-The Character selection screen was the third task of my four tasks, but only made it to the early stages of development as we didn't quite get all the elemental types and spells implemented, so decided it wouldn't have made sense to include a character selection screen without first having the spells for the character type and the final character models themselves. 
+The Character selection screen was the third task of my four tasks, it made it to the early stages of development as we didn't quite get all the elemental types and spells implemented, so decided it wouldn't have made sense to include a character selection screen without first having the spells for the character type and the final character models themselves. 
 
 The image above shows the direction I was intending to head with the character selection.
 
