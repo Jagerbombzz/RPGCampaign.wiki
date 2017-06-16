@@ -1,7 +1,7 @@
 # **Graphical User Interface  (GUI)**
 
 <p float="left">
-  <img src="https://drive.google.com/drive/folders/0B0dw4_MjhuV2RndDOFl3RDU4S3M/SpinnerGuI.png" width="75%">
+  <img src="https://drive.google.com/open?id=0B0dw4_MjhuV2aVJTSkpQNmZ5dDQ" width="75%">
 </p>
 
 ---
