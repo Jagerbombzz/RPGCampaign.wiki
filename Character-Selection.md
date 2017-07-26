@@ -16,7 +16,7 @@ We Tossed up between a few models offered on Mixamo during the early stages of d
 For research into character models, I took inspiration from the Following:
 
 <p style="float:left;width:50%;height:150px;">
-<img src="http://www.semtech.com/wireless-rf/internet-of-things/img/what-network_diagram.png" width="50%">
+<img src="https://s-media-cache-ak0.pinimg.com/originals/73/14/e5/7314e5db541dc9b30aac033eac4abaa5.jpg" width="50%">
 </p>
 I like the cartoonish style of this artist and was thinking about developing something similar for our enemy designs which we later settled on ghosts that were going to represent each zone, red ghost for fire, blue ghost for water, green ghost for earth and white ghost for air.  
 
